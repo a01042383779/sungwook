@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex_study2.html</title>
+    <style>
+        /*
+          기분 정바향, main axis(메인축), 왼쪽->우측 (row)
+          방향을 변경하고 싶다. (메인측을 변경하고 싶다.) flex-directic
+          - row (왼>오)
+          - row (오>아래)
+
+          정방향(메인축) 컨트롤은 jutify-content 속성으로 조정 
+          -flex:start(default): 정방향의 시작위치로 붙는다.
+          -flex:end: 정방향의 끝 위치로 붙는다.
+          -center: 중앙정렬
+          -space-evenly: 간격이 모두 동일
+          -space-between: 자식의 양쪽 간격이 모두 동일하다.
+                          자식간 간격은 중첨
+         크로스뱡향(크로스측) 컨트롤은 align-items 속성으로 조정 
+         -stretch(default: 크로스방향의 끝 위치로 붙는다.
+
+          */
+        .container { 
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            
+            background-color: ;
+            background-color: #ccc; width: 500px; height: 500px; 
+        }
+        .container > div { background-color: slateblue; 
+                        min-width: 48px; min-height: 48px; 
+                        padding: 12px;
+                        border: 1px solid #ccc;
+                    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>A</div>
+        <div>B</div>
+        <div>C</div>
+        <div>D</div>
+        <div>E</div>
+    </div>
+</body>
+</html>

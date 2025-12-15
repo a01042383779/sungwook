@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex_study3.html</title>
+    <style>
+        
+        .container { 
+            display: flex;
+            flex-direction: flex-start;
+            justify-content: flex-start;
+            align-items: center;
+            background-color: #ccc; height: 500px; 
+        }
+        /* flex-grow, flex-shrink 는 자식에게 적용하는 속성 flex-grow 는 남는 공간을 차지
+           flex-grow는 남는 공간을 차지하는 비율, 만약 한 자식만flex-grow 속성값을 가지고 있다면 비율만큼 남은 공간을  차지하게 된다.
+
+
+           shrink(수축)
+           flex-shrink는 width 혹은 flex-basis와 함께 있을 때 적용이 된다.
+           부모가 작아지면서 자식들도 작아지게 되었을 때 각 자식의 width 혹은 릳ㅌ
+        .container > div { background-color: slateblue; 
+                        min-width: 100
+                        px; min-height: 48px; 
+                        padding: 12px;
+                        border: 1px solid #ccc;
+                        font-size: 30px; color: #fff;
+                        flex-grow: 1;
+                    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>A</div>
+        <div>B</div>
+        <div>C</div>
+        <div>D</div>
+        <div>E</div>
+    </div>
+</body>
+</html>

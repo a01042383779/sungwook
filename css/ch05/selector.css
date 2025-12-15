@@ -1,0 +1,15 @@
+ * { font-weight: bold; color: darkorange;} 
+ .blue { color: lightblue}
+ * { color: olivedrab;}
+ P { color: plum;}
+ p.blue { color: slateblue;}
+
+ * {color: plum;}
+ 
+ .blue.dark { color: rgb(red, green, blue); }
+
+ #red {color: tomato;}
+
+ /*그룹선택자*/
+ span, .dark, #red {text-decoration: underline;}
+ span {text-decoration-color:black ;}
